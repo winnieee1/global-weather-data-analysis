@@ -1,0 +1,15 @@
+Item,Expected
+Total CSV Files,12159
+Total Records,3931419
+Total Columns,28
+Start Date,2024-01-01
+End Date,2024-12-31
+Missing TEMP,0
+Missing MAX,2582
+Missing MIN,3244
+Missing PRCP,321747
+Actual Missing Values,0
+Invalid Temperature Records,0
+Invalid Precipitation Records,0
+Duplicate STATION + DATE,0
+Invalid Dates,0

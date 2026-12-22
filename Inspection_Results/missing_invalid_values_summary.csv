@@ -1,0 +1,8 @@
+Field / Check,Issue Type,Missing Marker / Condition,Number of Records,Cleaning Action,Status
+TEMP,Missing,9999.9,0,Replace with NaN,Checked
+MAX,Missing,9999.9,2582,Replace with NaN,Processed
+MIN,Missing,9999.9,3244,Replace with NaN,Processed
+PRCP,Missing,99.99,321747,Replace with NaN,Processed
+Temperature,Invalid,MAX < MIN,0,No action required,Checked
+Precipitation,Invalid,PRCP less than 0,0,No action required,Checked
+Original Dataset - Actual Missing Values,Actual Missing,NaN,0,No action required,Checked

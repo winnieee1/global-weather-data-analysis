@@ -1,0 +1,17 @@
+Validation Item,Expected Result,Actual Result,Status
+Original CSV Files,12159,12159,PASS
+Organized CSV Files,12159,12159,PASS
+Total Files Checked,12159,12159,PASS
+Unreadable Files,0,0,PASS
+Incorrect Column Structure,0,0,PASS
+Missing Organized Files,0,0,PASS
+Extra Organized Files,0,0,PASS
+Remaining TEMP Markers,0,0,PASS
+Remaining MAX Markers,0,0,PASS
+Remaining MIN Markers,0,0,PASS
+Remaining PRCP Markers,0,0,PASS
+Row Count Mismatches,0,0,PASS
+Missing TEMP Values,0,0,PASS
+Missing MAX Values,2582,2582,PASS
+Missing MIN Values,3244,3244,PASS
+Missing PRCP Values,321747,321747,PASS

@@ -1,0 +1,29 @@
+Field Name,Description,Unit,Missing Value Marker
+STATION,Station number,N/A,Not specified
+DATE,Observation date (YYYY-MM-DD in supplied CSV),N/A,Not specified
+LATITUDE,Latitude of the station,Decimal degrees,Not specified
+LONGITUDE,Longitude of the station,Decimal degrees,Not specified
+ELEVATION,Elevation of the station,Meters,Not specified
+NAME,Name of station airport or military base,N/A,Not specified
+TEMP,Mean daily temperature (to tenths),°F,9999.9
+TEMP_ATTRIBUTES,Number of observations used to calculate mean temperature,Count,Not specified
+DEWP,Mean daily dew point temperature (to tenths),°F,9999.9
+DEWP_ATTRIBUTES,Number of observations used to calculate mean dew point,Count,Not specified
+SLP,Mean daily sea level pressure (to tenths),Millibars (to tenths),9999.9
+SLP_ATTRIBUTES,Number of observations used to calculate mean sea level pressure,Count,Not specified
+STP,Mean daily station pressure (to tenths),Millibars (to tenths),9999.9
+STP_ATTRIBUTES,Number of observations used to calculate mean station pressure,Count,Not specified
+VISIB,Mean daily visibility (to tenths),Miles,999.9
+VISIB_ATTRIBUTES,Number of observations used to calculate mean visibility,Count,Not specified
+WDSP,Mean daily wind speed (to tenths),Knots,999.9
+WDSP_ATTRIBUTES,Number of observations used to calculate mean wind speed,Count,Not specified
+MXSPD,Maximum sustained wind speed reported during the day,Knots,999
+GUST,Maximum wind gust reported during the day,Knots,999.9
+MAX,Maximum daily temperature (to tenths),°F,9999.9
+MAX_ATTRIBUTES,Indicates whether maximum temperature came from an explicit report or hourly observations,Flag,Not specified
+MIN,Minimum daily temperature (to tenths),°F,9999.9
+MIN_ATTRIBUTES,Indicates whether minimum temperature came from an explicit report or hourly observations,Flag,Not specified
+PRCP,"Total daily reported precipitation, including rain and melted snow",Inches,99.99
+PRCP_ATTRIBUTES,Code indicating the source and reporting period of precipitation data,Code (A–I),Not specified
+SNDP,"Snow depth, using the last reported value of the day",Inches,999.9
+FRSHTT,"Six-digit indicator for fog, rain or drizzle, snow or ice pellets, hail, thunder, and tornado or funnel cloud",Binary flags,Not specified
